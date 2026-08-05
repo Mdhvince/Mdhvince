@@ -23,12 +23,3 @@
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=fff&style=for-the-badge"/>
   </a>
 </p>
-
-  
-<h3 align="center"> Stats  </h3>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Mdhvince&show_icons=true&theme=transparent&count_private=true&include_all_commits=false"/><br><br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mdhvince&layout=compact&theme=transparent&hide=jupyter%20notebook"/>
-</p>
-
